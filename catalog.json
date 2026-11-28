@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "peashooter",
+    "name": "Peashooter",
+    "type": "plants",
+    "universe": "Plants vs. Zombies",
+    "group": "PvZ1",
+    "description": "Shoots Peas at the enemy",
+    "ability": "",
+    "stats": {},
+    "announced": true,
+    "portrait": "",
+    "animation": "",
+    "render": ""
+  }
+]
