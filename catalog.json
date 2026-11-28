@@ -9,8 +9,8 @@
     "ability": "",
     "stats": {},
     "announced": true,
-    "portrait": "",
-    "animation": "",
-    "render": ""
+    "portrait": "assets/peashooter/portrait-1795853267246.webp",
+    "animation": "assets/peashooter/animation-1795853268674.webp",
+    "render": "assets/peashooter/render-1795853271582.webp"
   }
 ]
